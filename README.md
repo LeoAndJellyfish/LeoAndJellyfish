@@ -34,7 +34,6 @@
 | [`LandBar`](https://github.com/LeoAndJellyfish/LandBar) | Windows 顶部通知与媒体悬浮栏（WPF） |
 | [`OpenSimDash`](https://github.com/LeoAndJellyfish/OpenSimDash) | F1 / ETS2 / ATS 等模拟驾驶遥测本地仪表盘（Rust / Tauri） |
 | [`StepUp`](https://github.com/LeoAndJellyfish/StepUp) | 综测条目管理应用（Dart / Flutter） |
-| [`StepONE`](https://github.com/LeoAndJellyfish/StepONE) | 个人成就整理与简历 / 求职信生成平台（Dart） |
 | [`Timetable2Calendar`](https://github.com/LeoAndJellyfish/Timetable2Calendar) | 中财教务课表 PDF / HTML / JSON 本地解析与 ICS 日历导出（TypeScript） |
 | [`Beautiful-Dictionary`](https://github.com/LeoAndJellyfish/Beautiful-Dictionary) | 界面更美观的本地词典工具 |
 
