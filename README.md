@@ -10,7 +10,7 @@
 
 | 仓库 | 说明 |
 | --- | --- |
-| [`agent-skills`](https://github.com/LeoAndJellyfish/agent-skills) | **Skill 汇总仓库与统一索引**，内置 `collaborative-development`、`collaborative-research`、`research-talk-video`、`cufe-slides`、`github-issue-to-release`、`resumable-background-job`、`juya-daily-briefing` 7 个技能，并索引以下独立旗舰仓 |
+| [`agent-skills`](https://github.com/LeoAndJellyfish/agent-skills) | **Skill 汇总仓库与统一索引**，内置 `collaborative-development`、`collaborative-research`、`research-talk-video`、`cufe-slides`、`institutional-doc-design`、`github-issue-to-release`、`resumable-background-job`、`juya-daily-briefing` 8 个技能，并索引以下独立旗舰仓 |
 | [`academic-less-ai-tone`](https://github.com/LeoAndJellyfish/academic-less-ai-tone) | 中文学术论文、研究报告、讲座逐字稿与幻灯片的去 AI 味证据核对与润色 Skill |
 | [`ted-pre-master`](https://github.com/LeoAndJellyfish/ted-pre-master) | 依据 TED 一手资料安排理解次序、创作与排练中文演讲稿的 Skill（含完整评测与测试套件） |
 
