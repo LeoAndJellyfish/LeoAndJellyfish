@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="100%" role="img" aria-labelledby="title-dark desc-dark">
+  <title id="title-dark">LeoAndJellyfish — Profile Dossier</title>
+  <desc id="desc-dark">Editorial masthead for LeoAndJellyfish (Beijing, CUFE): Agent Skills, DeepSeek Harness plugins, local-first tools, and empirical research.</desc>
+
+  <!-- Dark slate surface and zero-radius architectural frame -->
+  <rect x="0.5" y="0.5" width="899" height="185" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <rect x="618" y="1" width="281" height="184" fill="#161B22" />
+  <rect x="0" y="0" width="900" height="3.5" fill="#58A6FF" />
+  <line x1="618" y1="3.5" x2="618" y2="185.5" stroke="#30363D" stroke-width="1" />
+
+  <!-- Left primary editorial zone -->
+  <text x="32" y="39" fill="#79C0FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2">PROFILE DOSSIER · BEIJING · CUFE</text>
+
+  <text x="32" y="92" fill="#F0F6FC" font-family="Georgia, 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'Times New Roman', serif" font-size="35" font-weight="400" letter-spacing="-0.4">LeoAndJellyfish<tspan fill="#8B949E" font-size="24" font-weight="400">  /  游</tspan></text>
+
+  <text x="32" y="125" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">Agent Workflows, Local-First Tools &amp; Empirical Research</text>
+
+  <line x1="32" y1="143" x2="586" y2="143" stroke="#21262D" stroke-width="1" />
+  <text x="32" y="164" fill="#8B949E" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Composable Agent Skills · DSH Plugins · Desktop Utilities · Reproducible Studies</text>
+
+  <!-- Right institutional metadata grid -->
+  <text x="640" y="42" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2">INDEX</text>
+  <text x="872" y="42" text-anchor="end" fill="#F0F6FC" font-family="'Cascadia Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600">@LeoAndJellyfish</text>
+  <line x1="640" y1="54" x2="872" y2="54" stroke="#262C36" stroke-width="1" />
+
+  <text x="640" y="77" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2">AFFILIATION</text>
+  <text x="872" y="77" text-anchor="end" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">CUFE · Beijing</text>
+  <line x1="640" y1="89" x2="872" y2="89" stroke="#262C36" stroke-width="1" />
+
+  <text x="640" y="112" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2">FOCUS</text>
+  <text x="872" y="112" text-anchor="end" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Skills · DSH · Tools</text>
+  <line x1="640" y1="124" x2="872" y2="124" stroke="#262C36" stroke-width="1" />
+
+  <text x="640" y="147" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2">PORTAL</text>
+  <text x="872" y="147" text-anchor="end" fill="#79C0FF" font-family="'Cascadia Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600">leojellyfish.cn</text>
+  <line x1="640" y1="159" x2="872" y2="159" stroke="#262C36" stroke-width="1" />
+</svg>
